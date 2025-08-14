@@ -1,0 +1,174 @@
+@mixin light-weight-font{
+    font-weight: 200;
+    opacity: .8;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+html{
+    font-family: 'Syne';
+}
+
+body{
+    padding: 1rem;
+    background-color: #fffcf4;
+}
+main{
+    padding: 1rem;
+    padding-top: 3rem;
+    width: 100%;
+    border: 1px solid black;
+    
+}
+.view-1{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    p{
+        @include light-weight-font()
+    }
+
+    h1{
+        font-weight: 300;
+        font-size: 3.8rem;
+        width: 60%;
+    }
+
+    img{
+        width: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+    }
+}
+
+.view-2{
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+
+    .top{
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        p{
+           @include light-weight-font()
+        }
+        h1{
+            font-size: 3.4rem;
+            font-weight: 300;
+            line-height: .9;
+            margin: 1.4rem 0;
+        }
+
+        button{
+            padding: 1rem;
+            width: fit-content;
+            border: .7rem;
+            border-radius: .5em;
+            background-color: black;
+            color: #fffcf4;
+        }
+    }
+
+    .line{
+        background-color: black;
+        height: 1px;
+        
+    }
+
+    .bottom{
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+
+        .elem{
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+
+
+            svg{
+                width: 4rem;
+                aspect-ratio: 1/1;
+            }
+
+            h1{
+                font-size: 2.5rem;
+                font-weight: 400;
+            }
+
+            p{
+                @include light-weight-font();
+                font-family: 'Satoshi';
+                word-spacing: 2px;
+                line-height: 1.5;
+
+            }
+        }
+    }
+
+}
+
+
+
+
+@media (min-width:1020px) {
+    
+    main{
+        padding: 4rem;
+    }
+    .view-1{
+        
+        h1{
+            font-weight: 400;
+            font-size: 7.2rem;
+        }
+        p{
+            font-size: 1.3rem;
+    
+        }
+    }
+
+    .view-2{
+        flex-direction: row;
+
+        .top{
+            width: 80%;
+            
+
+            h1{
+                font-size: 7rem;
+            }
+        }
+        .line{
+            height: initial;
+            width: 1px;
+
+        }
+
+        .bottom{
+            margin-left: 2rem;
+            width: 40%;
+        }
+        .bottom{
+            .line{
+                height: 1px;
+                width: initial;
+                align-self: stretch;
+            }
+        }
+    }
+}

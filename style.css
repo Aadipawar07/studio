@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-family: 'Syne';
+}
+
+body {
+  padding: 1rem;
+  background-color: #fffcf4;
+}
+
+main {
+  padding: 1rem;
+  padding-top: 3rem;
+  width: 100%;
+  border: 1px solid black;
+}
+
+.view-1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.view-1 p {
+  font-weight: 200;
+  opacity: .8;
+}
+
+.view-1 h1 {
+  font-weight: 300;
+  font-size: 3.8rem;
+  width: 60%;
+}
+
+.view-1 img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.view-2 {
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.view-2 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.view-2 .top p {
+  font-weight: 200;
+  opacity: .8;
+}
+
+.view-2 .top h1 {
+  font-size: 3.4rem;
+  font-weight: 300;
+  line-height: .9;
+  margin: 1.4rem 0;
+}
+
+.view-2 .top button {
+  padding: 1rem;
+  width: fit-content;
+  border: .7rem;
+  border-radius: .5em;
+  background-color: black;
+  color: #fffcf4;
+}
+
+.view-2 .line {
+  background-color: black;
+  height: 1px;
+}
+
+.view-2 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.view-2 .bottom .elem {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.view-2 .bottom .elem svg {
+  width: 4rem;
+  aspect-ratio: 1/1;
+}
+
+.view-2 .bottom .elem h1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.view-2 .bottom .elem p {
+  font-weight: 200;
+  opacity: .8;
+  font-family: 'Satoshi';
+  word-spacing: 2px;
+  line-height: 1.5;
+}
+
+@media (min-width: 1020px) {
+  main {
+    padding: 4rem;
+  }
+  .view-1 h1 {
+    font-weight: 400;
+    font-size: 7.2rem;
+  }
+  .view-1 p {
+    font-size: 1.3rem;
+  }
+  .view-2 {
+    flex-direction: row;
+  }
+  .view-2 .top {
+    width: 80%;
+  }
+  .view-2 .top h1 {
+    font-size: 7rem;
+  }
+  .view-2 .line {
+    height: initial;
+    width: 1px;
+  }
+  .view-2 .bottom {
+    margin-left: 2rem;
+    width: 40%;
+  }
+  .view-2 .bottom .line {
+    height: 1px;
+    width: initial;
+    align-self: stretch;
+  }
+}
